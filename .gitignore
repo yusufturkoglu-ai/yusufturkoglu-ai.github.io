@@ -1,0 +1,9 @@
+/.quarto/
+/_site/
+**/*.quarto_ipynb
+.Rhistory
+.ipynb_checkpoints/
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store

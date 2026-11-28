@@ -1,0 +1,9 @@
+---
+title: "Site açıldı"
+description: "Bu sitenin neden ve nasıl kurulduğuna dair kısa bir not."
+date: 2026-11-28
+categories: [duyuru]
+---
+
+Bu site; projelerimi, fikirlerimi ve ders notlarımı tek bir yerde toplamak için kuruldu.
+Quarto ile yazılıyor ve GitHub Pages üzerinde yayınlanıyor. Zamanla büyüyecek.

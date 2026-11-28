@@ -1,0 +1,16 @@
+---
+title: "Devre Analizi"
+description: "Ohm ve Kirchhoff yasalarından başlayarak DC ve AC devre analizi."
+toc: false
+listing:
+  contents: "*.qmd"
+  type: table
+  sort: "filename"
+  fields: [title, description, reading-time]
+  field-display-names:
+    title: "Konu"
+    description: "Özet"
+    reading-time: "Okuma süresi"
+---
+
+Ohm ve Kirchhoff yasalarından başlayarak DC ve AC devre analizi. Notlar önerilen okuma sırasına göre listelenmiştir.

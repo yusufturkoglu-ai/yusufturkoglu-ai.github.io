@@ -1,0 +1,58 @@
+---
+# PROJE ŞABLONU
+# Kullanım: Bu dosyayı projeler/<alan>/<proje-adi>/index.qmd olarak kopyala.
+# Örnek: projeler/aviyonik/mil-std-1275f/index.qmd
+# Projenin resimleri ve dosyaları aynı klasörde durur.
+title: "Proje Başlığı"
+description: "Projeyi tek cümlede anlatan kısa açıklama (listelerde görünür)."
+date: 2026-11-28
+categories: [aviyonik]          # örn. aviyonik, elektronik, güç-elektroniği, yapay-zeka
+image: kapak.png                # listelerde görünen kapak resmi (aynı klasörde)
+draft: true                     # yayına hazır olunca false yap ya da sil
+---
+
+## Amaç
+
+Bu proje hangi problemi çözüyor? Hangi gereksinimleri karşılamalı?
+
+## Yöntem
+
+İzlenen yaklaşım, seçilen bileşenler ve tasarım kararlarının gerekçeleri.
+
+## Devre/Sistem Şeması
+
+![Sistem blok şeması](sema.svg){#fig-sema}
+
+@fig-sema'da sistemin genel yapısı görülmektedir.
+
+## Simülasyon/Test Sonuçları
+
+LTspice, MATLAB/Simulink veya bench testi sonuçları.
+
+| Parametre | Hedef | Ölçülen |
+|-----------|-------|---------|
+| Giriş gerilimi | 28 V | 27,8 V |
+
+Kod örneği (çalıştırılmaz, yalnızca gösterilir):
+
+```matlab
+% MATLAB örneği
+t = 0:1e-4:0.1;
+v = 28 + 2*sin(2*pi*50*t);
+plot(t, v); grid on;
+```
+
+## Karşılaşılan Sorunlar
+
+Ne beklenmedik çıktı, nasıl çözüldü, hangisi hâlâ açık?
+
+## Dosyalar
+
+- [Kaynak kod](kod.zip)
+- [Şema (PDF)](sema.pdf)
+- [LTspice dosyası](devre.asc)
+
+## Sonraki Adımlar
+
+- [ ] Yapılacak 1
+- [ ] Yapılacak 2

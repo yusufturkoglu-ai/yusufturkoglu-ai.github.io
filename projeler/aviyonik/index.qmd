@@ -1,0 +1,13 @@
+---
+title: "Aviyonik Projeleri"
+description: "Roket aviyoniği, uçuş bilgisayarı, telemetri ve güç sistemleri."
+toc: false
+listing:
+  contents: "*/index.qmd"
+  type: grid
+  sort: "date desc"
+  fields: [image, title, description, date]
+  date-format: "D MMMM YYYY"
+---
+
+Roket aviyoniği, uçuş bilgisayarı, telemetri ve güç sistemleri.

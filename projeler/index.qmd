@@ -1,0 +1,15 @@
+---
+title: "Projeler"
+description: "Aviyonik, elektronik ve yapay zekâ alanlarındaki tüm projelerim."
+toc: false
+listing:
+  contents: "*/*/index.qmd"
+  type: grid
+  sort: "date desc"
+  categories: true
+  fields: [image, title, description, categories, date]
+  date-format: "D MMMM YYYY"
+---
+
+Her proje kendi klasöründe, kendi dosyalarıyla birlikte durur. Alana göre görmek için:
+[Aviyonik](aviyonik/index.qmd) · [Elektronik](elektronik/index.qmd) · [Yapay Zekâ](yapay-zeka/index.qmd)

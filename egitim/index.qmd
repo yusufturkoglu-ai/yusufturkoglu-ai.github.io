@@ -1,0 +1,13 @@
+---
+title: "Eğitim"
+description: "Konu konu ders notları, çözümlü örnekler ve deneyler."
+toc: false
+---
+
+Ders notları konulara göre ayrılmıştır. Her not aynı düzeni izler:
+öğrenme hedefleri, temel kavramlar, adım adım formüller, çözümlü örnek, devre şeması,
+deney ve alıştırmalar.
+
+- [Devre Analizi](devre-analizi/index.qmd)
+- [Elektronik](elektronik/index.qmd)
+- [Kontrol](kontrol/index.qmd)

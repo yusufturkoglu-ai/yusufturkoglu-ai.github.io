@@ -1,0 +1,75 @@
+# _quarto.yml — Sitenin ana yapılandırma dosyası
+project:
+  type: website
+  output-dir: _site
+  # Yalnızca .qmd dosyaları sayfa olur; README.md, LICENSE.md gibi dosyalar yayınlanmaz.
+  # _ ile başlayan klasörler (ör. _sablonlar/) zaten atlanır.
+  render:
+    - "**/*.qmd"
+
+lang: tr
+
+website:
+  title: "İsmail Türkoğlu"
+  description: "Aviyonik, elektronik, güç elektroniği ve yapay zekâ projeleri; ders notları ve deneyler."
+  site-url: "https://yusufturkoglu-ai.github.io"
+  repo-url: "https://github.com/yusufturkoglu-ai/yusufturkoglu-ai.github.io"
+  repo-actions: [edit, issue]
+  search: true
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Ana Sayfa
+      - text: Projeler
+        menu:
+          - href: projeler/index.qmd
+            text: Tüm Projeler
+          - href: projeler/aviyonik/index.qmd
+            text: Aviyonik
+          - href: projeler/elektronik/index.qmd
+            text: Elektronik
+          - href: projeler/yapay-zeka/index.qmd
+            text: Yapay Zekâ
+      - text: Eğitim
+        menu:
+          - href: egitim/index.qmd
+            text: Tüm Dersler
+          - href: egitim/devre-analizi/index.qmd
+            text: Devre Analizi
+          - href: egitim/elektronik/index.qmd
+            text: Elektronik
+          - href: egitim/kontrol/index.qmd
+            text: Kontrol
+      - href: fikirler/index.qmd
+        text: Fikirler
+      - href: hakkimda/index.qmd
+        text: Hakkımda
+    right:
+      - icon: github
+        href: "https://github.com/yusufturkoglu-ai"
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 İsmail Türkoğlu · İçerik [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile lisanslıdır."
+    right: "[Quarto](https://quarto.org) ile yapıldı."
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+    toc-title: "Bu sayfada"
+    number-sections: false
+    code-copy: true
+    code-overflow: wrap
+    html-math-method: mathjax
+    lightbox: true
+    smooth-scroll: true
+
+# Python/MATLAB çıktıları bilgisayarında hesaplanır, _freeze/ klasörüne kaydedilir.
+# Böylece GitHub Actions'ta Python/Jupyter kurmaya gerek kalmaz.
+execute:
+  freeze: auto
+  echo: true

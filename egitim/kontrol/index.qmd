@@ -1,0 +1,16 @@
+---
+title: "Kontrol"
+description: "Transfer fonksiyonu, kararlılık ve MATLAB/Simulink ile kontrol sistemleri."
+toc: false
+listing:
+  contents: "*.qmd"
+  type: table
+  sort: "filename"
+  fields: [title, description, reading-time]
+  field-display-names:
+    title: "Konu"
+    description: "Özet"
+    reading-time: "Okuma süresi"
+---
+
+Transfer fonksiyonu, kararlılık ve MATLAB/Simulink ile kontrol sistemleri. Notlar önerilen okuma sırasına göre listelenmiştir.

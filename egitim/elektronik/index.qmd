@@ -1,0 +1,16 @@
+---
+title: "Elektronik"
+description: "Diyot, transistör, işlemsel yükselteç ve temel elektronik devreler."
+toc: false
+listing:
+  contents: "*.qmd"
+  type: table
+  sort: "filename"
+  fields: [title, description, reading-time]
+  field-display-names:
+    title: "Konu"
+    description: "Özet"
+    reading-time: "Okuma süresi"
+---
+
+Diyot, transistör, işlemsel yükselteç ve temel elektronik devreler. Notlar önerilen okuma sırasına göre listelenmiştir.

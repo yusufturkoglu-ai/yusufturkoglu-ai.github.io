@@ -1,0 +1,13 @@
+---
+title: "Yapay Zekâ Projeleri"
+description: "Sinyal sınıflandırma ve makine öğrenmesi projeleri."
+toc: false
+listing:
+  contents: "*/index.qmd"
+  type: grid
+  sort: "date desc"
+  fields: [image, title, description, date]
+  date-format: "D MMMM YYYY"
+---
+
+Sinyal sınıflandırma ve makine öğrenmesi projeleri.

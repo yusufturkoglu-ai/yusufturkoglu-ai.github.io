@@ -1,0 +1,27 @@
+---
+title: "Merhaba, ben İsmail Türkoğlu"
+subtitle: "Elektrik-Elektronik Mühendisliği öğrencisi · ANKA Roket Takımı aviyonik sorumlusu"
+toc: false
+listing:
+  id: son-projeler
+  contents: "projeler/*/*/index.qmd"
+  type: grid
+  sort: "date desc"
+  max-items: 6
+  fields: [image, title, description, categories, date]
+  date-format: "D MMMM YYYY"
+---
+
+Erzurum Teknik Üniversitesi'nde Elektrik-Elektronik Mühendisliği okuyorum. Devre tasarımı,
+aviyonik sistemler, güç elektroniği ve yapay zekâ ile sinyal sınıflandırma üzerine çalışıyorum.
+Bu sitede projelerimi, fikirlerimi ve ders notlarımı paylaşıyorum. Amacım, zamanla öğrenciler
+için açık bir eğitim kaynağı oluşturmak.
+
+**Çalıştığım araçlar:** LTspice, MATLAB/Simulink, EasyEDA, Python.
+
+[Projeler](projeler/index.qmd){.btn .btn-primary} [Ders Notları](egitim/index.qmd){.btn .btn-outline-primary} [Hakkımda](hakkimda/index.qmd){.btn .btn-outline-secondary}
+
+## Son projeler
+
+::: {#son-projeler}
+:::

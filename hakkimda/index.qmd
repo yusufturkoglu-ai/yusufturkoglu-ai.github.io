@@ -1,0 +1,28 @@
+---
+title: "Hakkımda"
+toc: false
+---
+
+Erzurum Teknik Üniversitesi'nde Elektrik-Elektronik Mühendisliği öğrencisiyim.
+ANKA Roket Takımı'nda aviyonik ekibinin sorumlusuyum.
+
+## İlgi alanlarım
+
+- Devre tasarımı ve analizi
+- Aviyonik ve gömülü sistemler
+- Güç elektroniği
+- Yapay zekâ ile sinyal sınıflandırma
+- Eğitim deney kitleri
+
+## Kullandığım araçlar
+
+LTspice, MATLAB/Simulink, EasyEDA, Python.
+
+## Hedefim
+
+Uzun vadede eğitimci olmak. Bu siteyi ileride öğrencilerim için bir ders materyali olarak
+kullanmayı planlıyorum.
+
+## İletişim
+
+- GitHub: [github.com/yusufturkoglu-ai](https://github.com/yusufturkoglu-ai)

@@ -1,0 +1,13 @@
+---
+title: "Elektronik Projeleri"
+description: "Analog/dijital devre tasarımı, PCB ve güç elektroniği projeleri."
+toc: false
+listing:
+  contents: "*/index.qmd"
+  type: grid
+  sort: "date desc"
+  fields: [image, title, description, date]
+  date-format: "D MMMM YYYY"
+---
+
+Analog/dijital devre tasarımı, PCB ve güç elektroniği projeleri.

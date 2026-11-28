@@ -1,0 +1,14 @@
+---
+title: "Fikirler"
+description: "Henüz olgunlaşmamış fikirler, kısa notlar ve denemeler."
+toc: false
+listing:
+  contents: "*.qmd"
+  type: default
+  sort: "date desc"
+  categories: true
+  fields: [date, title, description, categories]
+  date-format: "D MMMM YYYY"
+---
+
+Burada yarım kalmış, üzerinde düşündüğüm ya da ileride projeye dönüşebilecek fikirleri paylaşıyorum.

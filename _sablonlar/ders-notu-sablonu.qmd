@@ -1,0 +1,86 @@
+---
+# DERS NOTU ŞABLONU
+# Kullanım: Bu dosyayı egitim/<konu>/NN-konu-adi.qmd olarak kopyala.
+# Baştaki NN sırayı belirler. Örnek: egitim/devre-analizi/02-kirchhoff-yasalari.qmd
+# Şekiller egitim/<konu>/sekiller/ altında durur.
+title: "Konu Başlığı"
+description: "Bu notta ne öğrenileceğinin bir cümlelik özeti."
+date: 2026-11-28
+draft: true
+---
+
+## Öğrenme Hedefleri
+
+Bu notun sonunda öğrenci:
+
+1. ... tanımlayabilecek,
+2. ... hesaplayabilecek,
+3. ... ölçebilecek.
+
+## Temel Kavramlar
+
+Kavramın tanımı. Teknik terimin İngilizcesi parantez içinde verilir: gerilim (voltage).
+
+## Formüller
+
+Ana formül, numaralı denklem olarak:
+
+$$
+V = I \cdot R
+$$ {#eq-ohm}
+
+Türetme satır satır gösterilir:
+
+$$
+\begin{aligned}
+V &= I \cdot R \\
+\frac{V}{R} &= \frac{I \cdot R}{R} \\
+I &= \frac{V}{R}
+\end{aligned}
+$$
+
+Metin içinde denkleme atıf: @eq-ohm.
+
+## Çözümlü Örnek
+
+**Soru:** ...
+
+**Çözüm:** Formül önce sembolik yazılır, sonra değerler sembol sembol yerine konur:
+
+$$
+\begin{aligned}
+I &= \frac{V}{R} \\
+  &= \frac{12\ \text{V}}{4\ \text{k}\Omega} \\
+  &= \frac{12}{4 \times 10^{3}}\ \text{A} \\
+  &= 3 \times 10^{-3}\ \text{A} = 3\ \text{mA}
+\end{aligned}
+$$
+
+## Devre Şeması
+
+![Devre şeması açıklaması](sekiller/sema.svg){#fig-devre width=60%}
+
+## Deney/Uygulama
+
+**Malzemeler:** ...
+
+**Adımlar:**
+
+1. Devreyi @fig-devre'deki gibi kur.
+2. ...
+
+**Ölçüm tablosu:**
+
+| Ölçüm | Hesaplanan | Ölçülen | Hata (%) |
+|-------|-----------|---------|----------|
+| 1     |           |         |          |
+
+## Alıştırmalar
+
+1. ...
+2. ...
+
+::: {.callout-tip collapse="true"}
+## Alıştırma 1 için ipucu
+...
+:::

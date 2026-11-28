@@ -1,0 +1,88 @@
+---
+title: "Gerilim Bölücü"
+description: "İki dirençle bir gerilimin istenen orana nasıl bölündüğü."
+date: 2026-11-28
+---
+
+## Öğrenme Hedefleri
+
+Bu notun sonunda öğrenci:
+
+1. Gerilim bölücü (voltage divider) devresini tanımlayabilecek,
+2. Çıkış gerilimini Ohm yasası ve Kirchhoff'un gerilim yasasından türetebilecek,
+3. Hesaplanan değeri ölçümle karşılaştırabilecek.
+
+## Temel Kavramlar
+
+Seri bağlı iki dirençten aynı akım geçer. Kaynak gerilimi, dirençler arasında
+direnç değerleriyle orantılı olarak paylaşılır. Çıkış, alttaki direncin uçlarından alınır.
+
+## Formüller
+
+Seri devrede eşdeğer direnç:
+
+$$
+R_{\text{eş}} = R_1 + R_2
+$$
+
+Devreden geçen akım, Ohm yasasından:
+
+$$
+I = \frac{V_{in}}{R_{\text{eş}}} = \frac{V_{in}}{R_1 + R_2}
+$$
+
+Çıkış gerilimi $R_2$ üzerindeki gerilimdir:
+
+$$
+\begin{aligned}
+V_{out} &= I \cdot R_2 \\
+        &= \frac{V_{in}}{R_1 + R_2} \cdot R_2 \\
+        &= V_{in} \cdot \frac{R_2}{R_1 + R_2}
+\end{aligned}
+$$ {#eq-bolucu}
+
+## Çözümlü Örnek
+
+**Soru:** $V_{in} = 12\ \text{V}$, $R_1 = 10\ \text{k}\Omega$ ve $R_2 = 5\ \text{k}\Omega$ ise
+$V_{out}$ kaç volttur?
+
+**Çözüm:** @eq-bolucu'da sembolleri sırayla yerine koyalım:
+
+$$
+\begin{aligned}
+V_{out} &= V_{in} \cdot \frac{R_2}{R_1 + R_2} \\
+        &= 12\ \text{V} \cdot \frac{5\ \text{k}\Omega}{10\ \text{k}\Omega + 5\ \text{k}\Omega} \\
+        &= 12\ \text{V} \cdot \frac{5\ \text{k}\Omega}{15\ \text{k}\Omega} \\
+        &= 12\ \text{V} \cdot \frac{1}{3} \\
+        &= 4\ \text{V}
+\end{aligned}
+$$
+
+## Devre Şeması
+
+![Gerilim bölücü devresi](sekiller/gerilim-bolucu.svg){#fig-bolucu width=55%}
+
+## Deney/Uygulama
+
+**Malzemeler:** 12 V DC kaynak, 10 kΩ ve 5,1 kΩ direnç, breadboard, multimetre.
+
+**Adımlar:**
+
+1. Devreyi @fig-bolucu'deki gibi kur.
+2. Multimetreyi DC gerilim kademesine al ve $R_2$ uçlarındaki gerilimi ölç.
+3. Ölçtüğün değeri hesapladığın değerle karşılaştır.
+
+| Ölçüm | Hesaplanan | Ölçülen | Hata (%) |
+|-------|-----------|---------|----------|
+| $V_{out}$ | 4,00 V | | |
+
+## Alıştırmalar
+
+1. $V_{in} = 5\ \text{V}$ ve $R_1 = R_2$ ise $V_{out}$ kaçtır?
+2. $V_{in} = 9\ \text{V}$ kaynaktan $3{,}3\ \text{V}$ elde etmek için $R_1 = 10\ \text{k}\Omega$ ise $R_2$ ne olmalıdır?
+3. Çıkışa $R_L = 5\ \text{k}\Omega$ yük bağlanırsa örnekteki $V_{out}$ nasıl değişir?
+
+::: {.callout-tip collapse="true"}
+## Alıştırma 3 için ipucu
+Yük, $R_2$ ile paralel bağlanır. Önce $R_2 \parallel R_L$ eşdeğerini bul.
+:::

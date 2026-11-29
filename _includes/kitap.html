@@ -1,0 +1,149 @@
+<!-- _includes/kitap.html
+     Kitap davranışları. Her sayfanın sonunda çalışır.
+     - Kitabın sırasını görünmez kenar çubuğundan (sidebar, _quarto.yml) okur.
+     - İçindekiler'i, sayfa numarasını ve üst başlık satırını kendisi üretir.
+     - Motifleri yerine koyar: kandil, filiz, su yolu, hüdhüd, sonsuz düğüm, pervane.
+     - Sayfa çevirme: ← → tuşları, telefonda parmakla kaydırma, çevirme yönü.
+     Yeni sayfa eklerken bu dosyaya dokunman gerekmez. -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var main = document.querySelector("main.content");
+  if (!main) return;
+
+  function svg(id, sinif, etiket) {
+    var s = '<svg class="' + (sinif || "") + '" viewBox="' + ({ "m-suyolu": "0 0 300 40", "m-kandil": "0 0 60 84", "m-kose": "0 0 50 50", "m-ok-sag": "0 0 24 24", "m-ok-sol": "0 0 24 24" }[id] || "0 0 100 100") + '"';
+    s += etiket ? ' role="img" aria-label="' + etiket + '"' : ' aria-hidden="true"';
+    return s + '><use href="#' + id + '"></use></svg>';
+  }
+  function sade(u) {
+    u = decodeURI(u.split("#")[0].split("?")[0]);
+    return u.replace(/index\.html$/, "").replace(/\.html$/, "");
+  }
+
+  // 1) Kitabın sırası: kenar çubuğundaki bağlantılar, tekrarlananlar atılır
+  var sira = [], gorulen = {};
+  document.querySelectorAll("#quarto-sidebar a.sidebar-link").forEach(function (a) {
+    var u = sade(a.href);
+    if (!gorulen[u]) { gorulen[u] = true; sira.push({ url: u, a: a, ad: a.textContent.trim() }); }
+  });
+  var no = sira.findIndex(function (o) { return o.url === sade(location.href); });
+  var buSayfa = sira[no];
+
+  // 2) Kapak
+  if (no === 0) document.body.classList.add("kapak");
+  var ac = document.querySelector(".kapak-ac");
+  if (ac && sira[1]) ac.href = sira[1].a.getAttribute("href");
+
+  // 3) Bölüm açılışı mı? (kenar çubuğunda bölüm başlığı olan sayfa) → kandil
+  var bolumMu = buSayfa && (buSayfa.a.closest(".sidebar-item-section > .sidebar-item-container") || document.querySelector(".quarto-listing"));
+  var baslikBlogu = document.getElementById("title-block-header");
+  if (bolumMu && no > 0) {
+    document.body.classList.add("bolum-acilis");
+    if (baslikBlogu) baslikBlogu.insertAdjacentHTML("afterbegin", svg("m-kandil", "kandil"));
+  }
+
+  // 4) Üst başlık satırı: en üstteki bölümün adı · sayfanın adı
+  function ustBolum(a) {
+    var ad = null, ul = a.closest("ul.sidebar-section");
+    while (ul) {
+      var lbl = document.getElementById(ul.getAttribute("aria-labelledby"));
+      if (lbl) ad = lbl.textContent.trim();
+      ul = ul.parentElement.closest("ul.sidebar-section");
+    }
+    if (!ad && bolumMu) ad = a.textContent.trim();
+    return ad;
+  }
+  if (no > 0 && buSayfa) {
+    var sol = ustBolum(buSayfa.a) || "Dârü'l-Fünûn";
+    var kunye = document.createElement("div");
+    kunye.className = "kunye";
+    kunye.innerHTML = "<span></span><span></span>";
+    kunye.children[0].textContent = sol;
+    kunye.children[1].textContent = buSayfa.ad;
+    main.prepend(kunye);
+  }
+  main.insertAdjacentHTML("afterbegin", svg("m-kose", "kose sol") + svg("m-kose", "kose sag"));
+
+  // 5) Motifler: filiz (başlık önü), su yolu (--- çizgisi), hüdhüd (::: {.merak})
+  main.querySelectorAll("h2").forEach(function (h) {
+    if (/^(Öğrenme Hedefleri|Alıştırmalar)/i.test(h.textContent.trim())) h.insertAdjacentHTML("afterbegin", svg("m-filiz", "filiz"));
+  });
+  main.querySelectorAll("hr").forEach(function (hr) { hr.insertAdjacentHTML("afterend", svg("m-suyolu", "su-yolu")); });
+  main.querySelectorAll(".merak").forEach(function (k) {
+    var ic = document.createElement("div");
+    while (k.firstChild) ic.appendChild(k.firstChild);
+    ic.insertAdjacentHTML("afterbegin", '<span class="merak-etiket">Merak et</span>');
+    k.appendChild(ic);
+    k.insertAdjacentHTML("afterbegin", svg("m-hudhud"));
+  });
+
+  // 6) Sayfa numarası (folyo) ve son sayfa
+  var sonraki = document.querySelector(".nav-page-next a");
+  var onceki = document.querySelector(".nav-page-previous a");
+  if (no > 0) {
+    if (!sonraki) {
+      main.insertAdjacentHTML("beforeend", '<div class="son-sayfa">' + svg("m-pervane", "", "Pervane ve mum") + "<p>Bu kitap yazılmaya devam ediyor.</p></div>");
+    }
+    main.insertAdjacentHTML("beforeend", '<div class="folyo">' + svg("m-dugum") + "<span>" + no + "</span>" + svg("m-dugum") + "</div>");
+  }
+
+  // 7) Çevirme butonları: ok çizimleri
+  if (onceki) onceki.insertAdjacentHTML("beforeend", svg("m-ok-sol"));
+  if (sonraki) sonraki.insertAdjacentHTML("beforeend", svg("m-ok-sag"));
+
+  // 8) İçindekiler sayfası: kenar çubuğundan üretilir
+  var fihrist = document.getElementById("fihrist");
+  var ROMA = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
+  function fihristListe(ul, derinlik, ustUrl) {
+    var ol = document.createElement("ol"), sayac = 0;
+    Array.prototype.forEach.call(ul.children, function (li) {
+      var a = li.querySelector(":scope > .sidebar-item-container a.sidebar-link");
+      if (!a) return;
+      var u = sade(a.href), sayfaNo = sira.findIndex(function (o) { return o.url === u; });
+      var alt = li.querySelector(":scope > ul");
+      if (u === ustUrl) { // klasörün kendi index'i tekrar gelmiş: kendisini atla, altındakileri buraya al
+        if (alt) Array.prototype.slice.call(fihristListe(alt, derinlik, u).children).forEach(function (c) { ol.appendChild(c); sayac++; });
+        return;
+      }
+      if (sayfaNo <= 1) return; // kapak ve İçindekiler listede yer almaz
+      var yeni = document.createElement("li"), bag = document.createElement("a");
+      bag.href = a.getAttribute("href");
+      bag.innerHTML = (derinlik === 0 ? '<span class="no">' + (ROMA[sayac] || sayac + 1) + "</span>" : "")
+        + '<span class="ad"></span><span class="nokta"></span><span class="s">' + sayfaNo + "</span>";
+      bag.querySelector(".ad").textContent = a.textContent.trim();
+      yeni.appendChild(bag);
+      if (alt) { var altOl = fihristListe(alt, derinlik + 1, u); if (altOl.children.length) yeni.appendChild(altOl); }
+      ol.appendChild(yeni); sayac++;
+    });
+    return ol;
+  }
+  var kokListe = document.querySelector("#quarto-sidebar .sidebar-menu-container > ul");
+  if (fihrist && kokListe) { fihrist.innerHTML = ""; fihrist.appendChild(fihristListe(kokListe, 0, null)); }
+
+  // 9) Klavye (← →) ve parmakla kaydırma
+  document.addEventListener("keydown", function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey || /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (document.querySelector(".aa-DetachedOverlay")) return; // arama açıkken
+    if (e.key === "ArrowRight" && sonraki) sonraki.click();
+    if (e.key === "ArrowLeft" && onceki) onceki.click();
+  });
+  var x0 = null, y0 = null;
+  document.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  document.addEventListener("touchend", function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    x0 = null;
+    if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.8) return;
+    if (e.target.closest("mjx-container, .sourceCode, table, .table-responsive")) return; // yana kayan içerik
+    if (dx < 0 && sonraki) sonraki.click();
+    if (dx > 0 && onceki) onceki.click();
+  });
+
+  // 10) Çevirme yönü: gidilen sayfa kitapta öndeyse "ileri", gerideyse "geri"
+  window.addEventListener("pageswap", function (e) {
+    if (!e.activation || !e.activation.entry) return;
+    var hedef = sira.findIndex(function (o) { return o.url === sade(e.activation.entry.url); });
+    try { sessionStorage.setItem("kitap-yon", hedef >= 0 && hedef < no ? "geri" : "ileri"); } catch (h) {}
+  });
+});
+</script>

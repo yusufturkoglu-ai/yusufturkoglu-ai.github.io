@@ -41,6 +41,10 @@ $$
 
 Metin içinde denkleme atıf: @eq-ohm.
 
+<!-- --- yazınca araya "su yolu" süsü girer (bölümler arası ayraç) -->
+
+---
+
 ## Çözümlü Örnek
 
 **Soru:** ...
@@ -74,6 +78,11 @@ $$
 | Ölçüm | Hesaplanan | Ölçülen | Hata (%) |
 |-------|-----------|---------|----------|
 | 1     |           |         |          |
+
+<!-- "Merak et" kutusu: öğrenciye düşündürücü bir soru. Yanında hüdhüd motifi çıkar. -->
+::: {.merak}
+Düşündürücü bir soru: ... neden ...? ... değişirse ne olur?
+:::
 
 ## Alıştırmalar
 

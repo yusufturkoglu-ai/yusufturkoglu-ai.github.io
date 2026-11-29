@@ -1,0 +1,31 @@
+<!-- _includes/kitap-bas.html
+     Sayfa çizilmeden ÖNCE çalışır:
+     1) Günün paletini seçer (amblem döngüsüyle aynı hesap, her gün bir sonraki renk).
+     2) Sayfa çevirme efektinin yönünü (ileri/geri) ayarlar.
+     Eklenti gerektirmez. Renk eklemek/değiştirmek için PALETLER listesini düzenle. -->
+<script>
+(function () {
+  var PALETLER = [
+    // masa = arka plan, altin = süsler, kagit = sayfa, vurgu = başlık/bağlantı, ikincil = notlar
+    { masa: "#1b3354", altin: "#c49a3a", kagit: "#f6f0e1", vurgu: "#9c2f2a", ikincil: "#1f7a78" }, // İlim · Lacivert ve Altın
+    { masa: "#13695f", altin: "#e3a81c", kagit: "#f3e6c8", vurgu: "#b9531c", ikincil: "#0e7c6f" }, // Toprak ve Lale
+    { masa: "#14607a", altin: "#c8b08a", kagit: "#f2ead8", vurgu: "#c24f34", ikincil: "#2f7f7a" }, // Çini · Deniz Mavisi
+    { masa: "#4a2a48", altin: "#d4a940", kagit: "#e9e2cf", vurgu: "#a8324a", ikincil: "#5d7d58" }, // Seyr-i Sülûk · Mürdüm
+    { masa: "#3b2f24", altin: "#e3a81c", kagit: "#f6efdf", vurgu: "#b9531c", ikincil: "#14607a" }  // Kum ve Hardal
+  ];
+  var MOD = "gun"; // "gun" → her gün değişir, "saat" → her saat değişir (amblem-dongusu.html ile aynı olmalı)
+  var simdi = new Date();
+  var sira = MOD === "saat" ? simdi.getHours() % PALETLER.length
+    : Math.floor((simdi - new Date(simdi.getFullYear(), 0, 1)) / 86400000) % PALETLER.length;
+  var p = PALETLER[sira], kok = document.documentElement;
+  Object.keys(p).forEach(function (k) { kok.style.setProperty("--p-" + k, p[k]); });
+
+  // Sayfa çevirme yönü. Eski sayfa giderken yönü yazar (pageswap), yeni sayfa açılırken okur (pagereveal).
+  window.addEventListener("pagereveal", function (e) {
+    if (!e.viewTransition) return;
+    var yon = "ileri";
+    try { yon = sessionStorage.getItem("kitap-yon") || "ileri"; } catch (h) {}
+    try { e.viewTransition.types.add(yon); } catch (h) {}
+  });
+})();
+</script>

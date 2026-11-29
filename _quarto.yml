@@ -1,9 +1,9 @@
-# _quarto.yml — Sitenin ana yapılandırma dosyası
+# _quarto.yml — Sitenin ana yapılandırma dosyası (kitap düzeni)
 project:
   type: website
   output-dir: _site
   # Yalnızca .qmd dosyaları sayfa olur; README.md, LICENSE.md gibi dosyalar yayınlanmaz.
-  # _ ile başlayan klasörler (ör. _sablonlar/) zaten atlanır.
+  # _ ile başlayan klasörler (ör. _sablonlar/, _tema/) zaten atlanır.
   render:
     - "**/*.qmd"
   # Sayfalarda doğrudan geçmeyen dosyaları da yayına kopyala (döngüdeki 5 amblem)
@@ -14,68 +14,85 @@ lang: tr
 
 website:
   title: "Dârü'l-Fünûn"
-  # Logo ve sekme simgesi. Hangisinin görüneceğini _includes/amblem-dongusu.html seçer (her gün değişir).
+  # Sekme simgesi. Hangisinin görüneceğini _includes/amblem-dongusu.html seçer (her gün değişir).
   favicon: resimler/amblem/favicon-1.svg
   description: "Aviyonik, elektronik, güç elektroniği ve yapay zekâ projeleri; ders notları ve deneyler."
   site-url: "https://yusufturkoglu-ai.github.io"
   repo-url: "https://github.com/yusufturkoglu-ai/yusufturkoglu-ai.github.io"
-  repo-actions: [edit, issue]
-  search: true
+  search:
+    location: navbar
+    type: overlay
+  # Sayfa çevirme butonları (önceki/sonraki) bu ayardan gelir.
+  # Sıra, aşağıdaki "sidebar" listesindeki sıradır.
   page-navigation: true
-  back-to-top-navigation: true
+  back-to-top-navigation: false
+  bread-crumbs: true
+
+  # Üst şerit: yalnızca İçindekiler ve Ara. Kitap dışında hiçbir şey yok.
   navbar:
     logo: resimler/amblem/amblem-1.svg
-    logo-alt: "Dârü'l-Fünûn amblemi"
+    logo-alt: "Dârü'l-Fünûn amblemi, kapağa dön"
+    title: false
     left:
-      - href: index.qmd
-        text: Ana Sayfa
-      - text: Projeler
-        menu:
-          - href: projeler/index.qmd
-            text: Tüm Projeler
+      - href: icindekiler.qmd
+        text: İçindekiler
+
+  # KİTABIN SIRASI
+  # Bu liste görünmez; İçindekiler sayfası ve sayfa çevirme sırası buradan üretilir.
+  # YENİ SAYFA EKLEYİNCE: dosyayı ait olduğu bölümün "contents:" listesine bir satır olarak ekle.
+  # Örnek: egitim/devre-analizi/02-kirchhoff.qmd yazdıysan, Devre Analizi'nin altına
+  #        - egitim/devre-analizi/02-kirchhoff.qmd   satırını ekle.
+  # Henüz sayfası olmayan alanlar (ör. Aviyonik) tek satırdır. İlk sayfası gelince
+  # Devre Analizi gibi "section / href / contents" biçimine çevrilir.
+  sidebar:
+    style: floating
+    contents:
+      - index.qmd
+      - icindekiler.qmd
+      - section: "Projeler"
+        href: projeler/index.qmd
+        contents:
           - href: projeler/aviyonik/index.qmd
-            text: Aviyonik
+            text: "Aviyonik"
           - href: projeler/elektronik/index.qmd
-            text: Elektronik
+            text: "Elektronik"
           - href: projeler/yapay-zeka/index.qmd
-            text: Yapay Zekâ
-      - text: Eğitim
-        menu:
-          - href: egitim/index.qmd
-            text: Tüm Dersler
-          - href: egitim/devre-analizi/index.qmd
-            text: Devre Analizi
-          - href: egitim/elektronik/index.qmd
-            text: Elektronik
-          - href: egitim/kontrol/index.qmd
-            text: Kontrol
-      - href: fikirler/index.qmd
-        text: Fikirler
-      - href: hakkimda/index.qmd
-        text: Hakkımda
-    right:
-      - icon: github
-        href: "https://github.com/yusufturkoglu-ai"
-        aria-label: GitHub
+            text: "Yapay Zekâ"
+      - section: "Eğitim"
+        href: egitim/index.qmd
+        contents:
+          - section: "Devre Analizi"
+            href: egitim/devre-analizi/index.qmd
+            contents:
+              - egitim/devre-analizi/01-gerilim-bolucu.qmd
+          - egitim/elektronik/index.qmd
+          - egitim/kontrol/index.qmd
+      - section: "Fikirler"
+        href: fikirler/index.qmd
+        contents:
+          - fikirler/2026-11-28-site-acildi.qmd
+      - hakkimda/index.qmd
+
   page-footer:
-    left: "© 2026 İsmail Türkoğlu · İçerik [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile lisanslıdır."
-    right: "[Quarto](https://quarto.org) ile yapıldı."
+    center: "© 2026 İsmail Türkoğlu · İçerik [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile lisanslıdır · [GitHub](https://github.com/yusufturkoglu-ai)"
 
 format:
   html:
-    theme:
-      light: cosmo
-      dark: darkly
-    toc: true
-    toc-title: "Bu sayfada"
+    theme: [cosmo, _tema/kitap.scss]
+    toc: false
     number-sections: false
     code-copy: true
     code-overflow: wrap
     html-math-method: mathjax
     lightbox: true
     smooth-scroll: true
-    # Amblem döngüsü (logo + favicon her gün değişir)
-    include-after-body: _includes/amblem-dongusu.html
+    # Günün paleti + sayfa çevirme yönü (sayfa çizilmeden önce çalışmalı)
+    include-in-header: _includes/kitap-bas.html
+    # Motif çizimleri (sonsuz düğüm, su yolu, kandil, pervane, hüdhüd, filiz)
+    include-before-body: _includes/motifler.html
+    include-after-body:
+      - _includes/amblem-dongusu.html
+      - _includes/kitap.html
 
 # Python/MATLAB çıktıları bilgisayarında hesaplanır, _freeze/ klasörüne kaydedilir.
 # Böylece GitHub Actions'ta Python/Jupyter kurmaya gerek kalmaz.

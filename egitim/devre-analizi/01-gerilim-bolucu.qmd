@@ -41,6 +41,8 @@ V_{out} &= I \cdot R_2 \\
 \end{aligned}
 $$ {#eq-bolucu}
 
+---
+
 ## Çözümlü Örnek
 
 **Soru:** $V_{in} = 12\ \text{V}$, $R_1 = 10\ \text{k}\Omega$ ve $R_2 = 5\ \text{k}\Omega$ ise
@@ -75,6 +77,10 @@ $$
 | Ölçüm | Hesaplanan | Ölçülen | Hata (%) |
 |-------|-----------|---------|----------|
 | $V_{out}$ | 4,00 V | | |
+
+::: {.merak}
+Çıkışa bir yük bağlarsan $V_{out}$ neden düşer? Yükün direnci küçüldükçe ne olur?
+:::
 
 ## Alıştırmalar
 

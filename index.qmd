@@ -1,27 +1,20 @@
 ---
-title: "Merhaba, ben İsmail Türkoğlu"
-subtitle: "Elektrik-Elektronik Mühendisliği öğrencisi · ANKA Roket Takımı aviyonik sorumlusu"
-toc: false
-listing:
-  id: son-projeler
-  contents: "projeler/*/*/index.qmd"
-  type: grid
-  sort: "date desc"
-  max-items: 6
-  fields: [image, title, description, categories, date]
-  date-format: "D MMMM YYYY"
+title: "Dârü'l-Fünûn"
+pagetitle: "Dârü'l-Fünûn · İsmail Türkoğlu"
+description: "Aviyonik, elektronik, güç elektroniği ve yapay zekâ projeleri; ders notları ve deneyler."
 ---
 
-Erzurum Teknik Üniversitesi'nde Elektrik-Elektronik Mühendisliği okuyorum. Devre tasarımı,
-aviyonik sistemler, güç elektroniği ve yapay zekâ ile sinyal sınıflandırma üzerine çalışıyorum.
-Bu sitede projelerimi, fikirlerimi ve ders notlarımı paylaşıyorum. Amacım, zamanla öğrenciler
-için açık bir eğitim kaynağı oluşturmak.
+<!-- KAPAK
+     Bu sayfa kitabın kapağıdır: yalnızca amblem, ad ve "Kitabı aç" butonu.
+     Amblem her gün değişir (_includes/amblem-dongusu.html).
+     "Kitabı aç" butonu kitaptaki ilk sayfaya (İçindekiler) gider. -->
 
-**Çalıştığım araçlar:** LTspice, MATLAB/Simulink, EasyEDA, Python.
-
-[Projeler](projeler/index.qmd){.btn .btn-primary} [Ders Notları](egitim/index.qmd){.btn .btn-outline-primary} [Hakkımda](hakkimda/index.qmd){.btn .btn-outline-secondary}
-
-## Son projeler
-
-::: {#son-projeler}
+::: {.kapak-icerik}
+```{=html}
+<img class="amblem-dongu" src="resimler/amblem/amblem-1.svg" alt="Dârü'l-Fünûn amblemi">
+<p class="kapak-baslik">Dârü'l-Fünûn</p>
+<p class="kapak-anlam">ilimler evi</p>
+<a class="kapak-ac" href="icindekiler.html">Kitabı aç <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#m-ok-sag"></use></svg></a>
+<p class="kapak-yazar">İsmail Türkoğlu</p>
+```
 :::

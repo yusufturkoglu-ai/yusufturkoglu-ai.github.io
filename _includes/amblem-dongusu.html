@@ -22,7 +22,7 @@
   var no = sira + 1;
 
   // Navbar logosu: amblem-1.svg → amblem-<no>.svg
-  document.querySelectorAll("img.navbar-logo").forEach(function (img) {
+  document.querySelectorAll("img.navbar-logo, img.amblem-dongu").forEach(function (img) {
     img.src = img.getAttribute("src").replace(/amblem-\d+\.svg/, "amblem-" + no + ".svg");
   });
   // Sekme simgesi: favicon-1.svg → favicon-<no>.svg

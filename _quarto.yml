@@ -13,7 +13,7 @@ project:
 lang: tr
 
 website:
-  title: "Müderris"
+  title: "Dârü'l-Fünûn"
   # Logo ve sekme simgesi. Hangisinin görüneceğini _includes/amblem-dongusu.html seçer (her gün değişir).
   favicon: resimler/amblem/favicon-1.svg
   description: "Aviyonik, elektronik, güç elektroniği ve yapay zekâ projeleri; ders notları ve deneyler."
@@ -25,7 +25,7 @@ website:
   back-to-top-navigation: true
   navbar:
     logo: resimler/amblem/amblem-1.svg
-    logo-alt: "Müderris amblemi"
+    logo-alt: "Dârü'l-Fünûn amblemi"
     left:
       - href: index.qmd
         text: Ana Sayfa

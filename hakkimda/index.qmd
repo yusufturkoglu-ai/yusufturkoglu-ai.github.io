@@ -23,6 +23,13 @@ LTspice, MATLAB/Simulink, EasyEDA, Python.
 Uzun vadede eğitimci olmak. Bu siteyi ileride öğrencilerim için bir ders materyali olarak
 kullanmayı planlıyorum.
 
+## Sitenin adı: Dârü'l-Fünûn
+
+*Dârü'l-Fünûn*, "fenler evi, ilimler evi" demektir. Osmanlı'da üniversiteye verilen addır ve
+bugünkü İstanbul Üniversitesi'nin öncüsüdür. Bu adı; matematikten astronomiye, mühendislikten
+dinî ilimlere kadar farklı ilim dallarını bir arada tutma, hem öğrenen hem öğreten olma ve
+bilginin nesilden nesile aktarılması hedefimi yansıttığı için seçtim.
+
 ## İletişim
 
 - GitHub: [github.com/yusufturkoglu-ai](https://github.com/yusufturkoglu-ai)

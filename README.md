@@ -1,4 +1,4 @@
-# Kişisel Web Sitesi
+# Dârü'l-Fünûn — Kişisel Web Sitesi
 
 Projelerim, fikirlerim ve ders notlarım. [Quarto](https://quarto.org) ile yazılır,
 GitHub Actions ile GitHub Pages'e otomatik yayınlanır.

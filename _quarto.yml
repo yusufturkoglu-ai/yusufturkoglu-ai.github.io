@@ -6,11 +6,16 @@ project:
   # _ ile başlayan klasörler (ör. _sablonlar/) zaten atlanır.
   render:
     - "**/*.qmd"
+  # Sayfalarda doğrudan geçmeyen dosyaları da yayına kopyala (döngüdeki 5 amblem)
+  resources:
+    - "resimler/amblem/*.svg"
 
 lang: tr
 
 website:
   title: "Müderris"
+  # Logo ve sekme simgesi. Hangisinin görüneceğini _includes/amblem-dongusu.html seçer (her gün değişir).
+  favicon: resimler/amblem/favicon-1.svg
   description: "Aviyonik, elektronik, güç elektroniği ve yapay zekâ projeleri; ders notları ve deneyler."
   site-url: "https://yusufturkoglu-ai.github.io"
   repo-url: "https://github.com/yusufturkoglu-ai/yusufturkoglu-ai.github.io"
@@ -19,6 +24,8 @@ website:
   page-navigation: true
   back-to-top-navigation: true
   navbar:
+    logo: resimler/amblem/amblem-1.svg
+    logo-alt: "Müderris amblemi"
     left:
       - href: index.qmd
         text: Ana Sayfa
@@ -67,6 +74,8 @@ format:
     html-math-method: mathjax
     lightbox: true
     smooth-scroll: true
+    # Amblem döngüsü (logo + favicon her gün değişir)
+    include-after-body: _includes/amblem-dongusu.html
 
 # Python/MATLAB çıktıları bilgisayarında hesaplanır, _freeze/ klasörüne kaydedilir.
 # Böylece GitHub Actions'ta Python/Jupyter kurmaya gerek kalmaz.

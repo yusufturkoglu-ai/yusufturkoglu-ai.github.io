@@ -1,0 +1,33 @@
+<!-- _includes/amblem-dongusu.html
+     Navbar logosunu ve sekme simgesini (favicon) 5 amblem arasında döndürür.
+     MOD = "gun"  → her gün bir sonraki amblem
+     MOD = "saat" → her saat bir sonraki amblem
+     Ziyaretçinin kendi saatine göre çalışır. Eklenti gerektirmez. -->
+<style>
+  .navbar-brand .navbar-logo { height: 44px; width: 44px; max-height: none; }
+</style>
+<script>
+(function () {
+  var MOD = "gun";
+  var ADET = 5;
+  var simdi = new Date();
+  var sira;
+  if (MOD === "saat") {
+    sira = simdi.getHours() % ADET;
+  } else {
+    var yilBasi = new Date(simdi.getFullYear(), 0, 1);
+    var gun = Math.floor((simdi - yilBasi) / 86400000);
+    sira = gun % ADET;
+  }
+  var no = sira + 1;
+
+  // Navbar logosu: amblem-1.svg → amblem-<no>.svg
+  document.querySelectorAll("img.navbar-logo").forEach(function (img) {
+    img.src = img.getAttribute("src").replace(/amblem-\d+\.svg/, "amblem-" + no + ".svg");
+  });
+  // Sekme simgesi: favicon-1.svg → favicon-<no>.svg
+  document.querySelectorAll('link[rel~="icon"]').forEach(function (l) {
+    l.href = l.getAttribute("href").replace(/favicon-\d+\.svg/, "favicon-" + no + ".svg");
+  });
+})();
+</script>

@@ -4,181 +4,294 @@
     "href": "projeler/yapay-zeka/index.html",
     "title": "Yapay Zekâ Projeleri",
     "section": "",
-    "text": "Sinyal sınıflandırma ve makine öğrenmesi projeleri.\n\n\n\n\n\n\n\n\nEşleşen öğe yok\n Başa dön"
+    "text": "Sinyal sınıflandırma ve makine öğrenmesi projeleri.\n\n\n\n\n\n\n\n\nEşleşen öğe yok",
+    "crumbs": [
+      "İçindekiler",
+      "Projeler",
+      "Yapay Zekâ"
+    ]
   },
   {
     "objectID": "projeler/elektronik/index.html",
     "href": "projeler/elektronik/index.html",
     "title": "Elektronik Projeleri",
     "section": "",
-    "text": "Analog/dijital devre tasarımı, PCB ve güç elektroniği projeleri.\n\n\n\n\n\n\n\n\nEşleşen öğe yok\n Başa dön"
+    "text": "Analog/dijital devre tasarımı, PCB ve güç elektroniği projeleri.\n\n\n\n\n\n\n\n\nEşleşen öğe yok",
+    "crumbs": [
+      "İçindekiler",
+      "Projeler",
+      "Elektronik"
+    ]
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Merhaba, ben İsmail Türkoğlu",
+    "title": "Dârü’l-Fünûn",
     "section": "",
-    "text": "Erzurum Teknik Üniversitesi’nde Elektrik-Elektronik Mühendisliği okuyorum. Devre tasarımı, aviyonik sistemler, güç elektroniği ve yapay zekâ ile sinyal sınıflandırma üzerine çalışıyorum. Bu sitede projelerimi, fikirlerimi ve ders notlarımı paylaşıyorum. Amacım, zamanla öğrenciler için açık bir eğitim kaynağı oluşturmak.\nÇalıştığım araçlar: LTspice, MATLAB/Simulink, EasyEDA, Python.\nProjeler Ders Notları Hakkımda"
-  },
-  {
-    "objectID": "index.html#son-projeler",
-    "href": "index.html#son-projeler",
-    "title": "Merhaba, ben İsmail Türkoğlu",
-    "section": "Son projeler",
-    "text": "Son projeler\n\n\n\n\nEşleşen öğe yok"
-  },
-  {
-    "objectID": "fikirler/index.html",
-    "href": "fikirler/index.html",
-    "title": "Fikirler",
-    "section": "",
-    "text": "Burada yarım kalmış, üzerinde düşündüğüm ya da ileride projeye dönüşebilecek fikirleri paylaşıyorum.\n\n\n\n\n\n\n\n\n\nSite açıldı\n\n\n\nduyuru\n\n\n\n\nBu sitenin neden ve nasıl kurulduğuna dair kısa bir not.\n\n\n\n\n\n\n28 Kasım 2026\n\n\n\n\n\nEşleşen öğe yok\n Başa dön"
-  },
-  {
-    "objectID": "egitim/kontrol/index.html",
-    "href": "egitim/kontrol/index.html",
-    "title": "Kontrol",
-    "section": "",
-    "text": "Transfer fonksiyonu, kararlılık ve MATLAB/Simulink ile kontrol sistemleri. Notlar önerilen okuma sırasına göre listelenmiştir.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\nKonu\nÖzet\nOkuma süresi\n\n\n\n\n\nEşleşen öğe yok\n Başa dön"
-  },
-  {
-    "objectID": "egitim/elektronik/index.html",
-    "href": "egitim/elektronik/index.html",
-    "title": "Elektronik",
-    "section": "",
-    "text": "Diyot, transistör, işlemsel yükselteç ve temel elektronik devreler. Notlar önerilen okuma sırasına göre listelenmiştir.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\nKonu\nÖzet\nOkuma süresi\n\n\n\n\n\nEşleşen öğe yok\n Başa dön"
-  },
-  {
-    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html",
-    "href": "egitim/devre-analizi/01-gerilim-bolucu.html",
-    "title": "Gerilim Bölücü",
-    "section": "",
-    "text": "Bu notun sonunda öğrenci:\n\nGerilim bölücü (voltage divider) devresini tanımlayabilecek,\nÇıkış gerilimini Ohm yasası ve Kirchhoff’un gerilim yasasından türetebilecek,\nHesaplanan değeri ölçümle karşılaştırabilecek."
-  },
-  {
-    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#öğrenme-hedefleri",
-    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#öğrenme-hedefleri",
-    "title": "Gerilim Bölücü",
-    "section": "",
-    "text": "Bu notun sonunda öğrenci:\n\nGerilim bölücü (voltage divider) devresini tanımlayabilecek,\nÇıkış gerilimini Ohm yasası ve Kirchhoff’un gerilim yasasından türetebilecek,\nHesaplanan değeri ölçümle karşılaştırabilecek."
-  },
-  {
-    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#temel-kavramlar",
-    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#temel-kavramlar",
-    "title": "Gerilim Bölücü",
-    "section": "Temel Kavramlar",
-    "text": "Temel Kavramlar\nSeri bağlı iki dirençten aynı akım geçer. Kaynak gerilimi, dirençler arasında direnç değerleriyle orantılı olarak paylaşılır. Çıkış, alttaki direncin uçlarından alınır."
-  },
-  {
-    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#formüller",
-    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#formüller",
-    "title": "Gerilim Bölücü",
-    "section": "Formüller",
-    "text": "Formüller\nSeri devrede eşdeğer direnç:\n\\[\nR_{\\text{eş}} = R_1 + R_2\n\\]\nDevreden geçen akım, Ohm yasasından:\n\\[\nI = \\frac{V_{in}}{R_{\\text{eş}}} = \\frac{V_{in}}{R_1 + R_2}\n\\]\nÇıkış gerilimi \\(R_2\\) üzerindeki gerilimdir:\n\\[\n\\begin{aligned}\nV_{out} &= I \\cdot R_2 \\\\\n        &= \\frac{V_{in}}{R_1 + R_2} \\cdot R_2 \\\\\n        &= V_{in} \\cdot \\frac{R_2}{R_1 + R_2}\n\\end{aligned}\n\\tag{1}\\]"
-  },
-  {
-    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#çözümlü-örnek",
-    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#çözümlü-örnek",
-    "title": "Gerilim Bölücü",
-    "section": "Çözümlü Örnek",
-    "text": "Çözümlü Örnek\nSoru: \\(V_{in} = 12\\ \\text{V}\\), \\(R_1 = 10\\ \\text{k}\\Omega\\) ve \\(R_2 = 5\\ \\text{k}\\Omega\\) ise \\(V_{out}\\) kaç volttur?\nÇözüm: Eşitlik 1’da sembolleri sırayla yerine koyalım:\n\\[\n\\begin{aligned}\nV_{out} &= V_{in} \\cdot \\frac{R_2}{R_1 + R_2} \\\\\n        &= 12\\ \\text{V} \\cdot \\frac{5\\ \\text{k}\\Omega}{10\\ \\text{k}\\Omega + 5\\ \\text{k}\\Omega} \\\\\n        &= 12\\ \\text{V} \\cdot \\frac{5\\ \\text{k}\\Omega}{15\\ \\text{k}\\Omega} \\\\\n        &= 12\\ \\text{V} \\cdot \\frac{1}{3} \\\\\n        &= 4\\ \\text{V}\n\\end{aligned}\n\\]"
-  },
-  {
-    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#devre-şeması",
-    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#devre-şeması",
-    "title": "Gerilim Bölücü",
-    "section": "Devre Şeması",
-    "text": "Devre Şeması\n\n\n\n\n\n\nŞekil 1: Gerilim bölücü devresi"
-  },
-  {
-    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#deneyuygulama",
-    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#deneyuygulama",
-    "title": "Gerilim Bölücü",
-    "section": "Deney/Uygulama",
-    "text": "Deney/Uygulama\nMalzemeler: 12 V DC kaynak, 10 kΩ ve 5,1 kΩ direnç, breadboard, multimetre.\nAdımlar:\n\nDevreyi Şekil 1’deki gibi kur.\nMultimetreyi DC gerilim kademesine al ve \\(R_2\\) uçlarındaki gerilimi ölç.\nÖlçtüğün değeri hesapladığın değerle karşılaştır.\n\n\n\n\nÖlçüm\nHesaplanan\nÖlçülen\nHata (%)\n\n\n\n\n\\(V_{out}\\)\n4,00 V"
-  },
-  {
-    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#alıştırmalar",
-    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#alıştırmalar",
-    "title": "Gerilim Bölücü",
-    "section": "Alıştırmalar",
-    "text": "Alıştırmalar\n\n\\(V_{in} = 5\\ \\text{V}\\) ve \\(R_1 = R_2\\) ise \\(V_{out}\\) kaçtır?\n\\(V_{in} = 9\\ \\text{V}\\) kaynaktan \\(3{,}3\\ \\text{V}\\) elde etmek için \\(R_1 = 10\\ \\text{k}\\Omega\\) ise \\(R_2\\) ne olmalıdır?\nÇıkışa \\(R_L = 5\\ \\text{k}\\Omega\\) yük bağlanırsa örnekteki \\(V_{out}\\) nasıl değişir?\n\n\n\n\n\n\n\nİpucuAlıştırma 3 için ipucu\n\n\n\n\n\nYük, \\(R_2\\) ile paralel bağlanır. Önce \\(R_2 \\parallel R_L\\) eşdeğerini bul."
-  },
-  {
-    "objectID": "egitim/devre-analizi/index.html",
-    "href": "egitim/devre-analizi/index.html",
-    "title": "Devre Analizi",
-    "section": "",
-    "text": "Ohm ve Kirchhoff yasalarından başlayarak DC ve AC devre analizi. Notlar önerilen okuma sırasına göre listelenmiştir.\n\n\n\n\n\n\n   \n    \n    \n      Sıralama Öğesi\n      Varsayılan\n      \n        Konu\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nKonu\n\n\n\nÖzet\n\n\n\nOkuma süresi\n\n\n\n\n\n\n\n\nGerilim Bölücü\n\n\nİki dirençle bir gerilimin istenen orana nasıl bölündüğü.\n\n\n2 dakika\n\n\n\n\n\n\nEşleşen öğe yok\n Başa dön"
-  },
-  {
-    "objectID": "egitim/index.html",
-    "href": "egitim/index.html",
-    "title": "Eğitim",
-    "section": "",
-    "text": "Ders notları konulara göre ayrılmıştır. Her not aynı düzeni izler: öğrenme hedefleri, temel kavramlar, adım adım formüller, çözümlü örnek, devre şeması, deney ve alıştırmalar.\n\nDevre Analizi\nElektronik\nKontrol\n\n\n\n\n Başa dön"
-  },
-  {
-    "objectID": "fikirler/2026-11-28-site-acildi.html",
-    "href": "fikirler/2026-11-28-site-acildi.html",
-    "title": "Site açıldı",
-    "section": "",
-    "text": "Bu site; projelerimi, fikirlerimi ve ders notlarımı tek bir yerde toplamak için kuruldu. Quarto ile yazılıyor ve GitHub Pages üzerinde yayınlanıyor. Zamanla büyüyecek.\n\n\n\n Başa dön"
+    "text": "Dârü'l-Fünûn\nilimler evi\nKitabı aç \nİsmail Türkoğlu",
+    "crumbs": [
+      "İçindekiler",
+      "Dârü'l-Fünûn"
+    ]
   },
   {
     "objectID": "hakkimda/index.html",
     "href": "hakkimda/index.html",
     "title": "Hakkımda",
     "section": "",
-    "text": "Erzurum Teknik Üniversitesi’nde Elektrik-Elektronik Mühendisliği öğrencisiyim. ANKA Roket Takımı’nda aviyonik ekibinin sorumlusuyum."
+    "text": "Erzurum Teknik Üniversitesi’nde Elektrik-Elektronik Mühendisliği öğrencisiyim. ANKA Roket Takımı’nda aviyonik ekibinin sorumlusuyum.",
+    "crumbs": [
+      "İçindekiler",
+      "Hakkımda"
+    ]
   },
   {
     "objectID": "hakkimda/index.html#ilgi-alanlarım",
     "href": "hakkimda/index.html#ilgi-alanlarım",
     "title": "Hakkımda",
     "section": "İlgi alanlarım",
-    "text": "İlgi alanlarım\n\nDevre tasarımı ve analizi\nAviyonik ve gömülü sistemler\nGüç elektroniği\nYapay zekâ ile sinyal sınıflandırma\nEğitim deney kitleri"
+    "text": "İlgi alanlarım\n\nDevre tasarımı ve analizi\nAviyonik ve gömülü sistemler\nGüç elektroniği\nYapay zekâ ile sinyal sınıflandırma\nEğitim deney kitleri",
+    "crumbs": [
+      "İçindekiler",
+      "Hakkımda"
+    ]
   },
   {
     "objectID": "hakkimda/index.html#kullandığım-araçlar",
     "href": "hakkimda/index.html#kullandığım-araçlar",
     "title": "Hakkımda",
     "section": "Kullandığım araçlar",
-    "text": "Kullandığım araçlar\nLTspice, MATLAB/Simulink, EasyEDA, Python."
+    "text": "Kullandığım araçlar\nLTspice, MATLAB/Simulink, EasyEDA, Python.",
+    "crumbs": [
+      "İçindekiler",
+      "Hakkımda"
+    ]
   },
   {
     "objectID": "hakkimda/index.html#hedefim",
     "href": "hakkimda/index.html#hedefim",
     "title": "Hakkımda",
     "section": "Hedefim",
-    "text": "Hedefim\nUzun vadede eğitimci olmak. Bu siteyi ileride öğrencilerim için bir ders materyali olarak kullanmayı planlıyorum."
+    "text": "Hedefim\nUzun vadede eğitimci olmak. Bu siteyi ileride öğrencilerim için bir ders materyali olarak kullanmayı planlıyorum.",
+    "crumbs": [
+      "İçindekiler",
+      "Hakkımda"
+    ]
   },
   {
     "objectID": "hakkimda/index.html#sitenin-adı-dârül-fünûn",
     "href": "hakkimda/index.html#sitenin-adı-dârül-fünûn",
     "title": "Hakkımda",
     "section": "Sitenin adı: Dârü’l-Fünûn",
-    "text": "Sitenin adı: Dârü’l-Fünûn\nDârü’l-Fünûn, “fenler evi, ilimler evi” demektir. Osmanlı’da üniversiteye verilen addır ve bugünkü İstanbul Üniversitesi’nin öncüsüdür. Bu adı; matematikten astronomiye, mühendislikten dinî ilimlere kadar farklı ilim dallarını bir arada tutma, hem öğrenen hem öğreten olma ve bilginin nesilden nesile aktarılması hedefimi yansıttığı için seçtim."
+    "text": "Sitenin adı: Dârü’l-Fünûn\nDârü’l-Fünûn, “fenler evi, ilimler evi” demektir. Osmanlı’da üniversiteye verilen addır ve bugünkü İstanbul Üniversitesi’nin öncüsüdür. Bu adı; matematikten astronomiye, mühendislikten dinî ilimlere kadar farklı ilim dallarını bir arada tutma, hem öğrenen hem öğreten olma ve bilginin nesilden nesile aktarılması hedefimi yansıttığı için seçtim.",
+    "crumbs": [
+      "İçindekiler",
+      "Hakkımda"
+    ]
   },
   {
     "objectID": "hakkimda/index.html#iletişim",
     "href": "hakkimda/index.html#iletişim",
     "title": "Hakkımda",
     "section": "İletişim",
-    "text": "İletişim\n\nGitHub: github.com/yusufturkoglu-ai"
+    "text": "İletişim\n\nGitHub: github.com/yusufturkoglu-ai",
+    "crumbs": [
+      "İçindekiler",
+      "Hakkımda"
+    ]
+  },
+  {
+    "objectID": "fikirler/2026-11-28-site-acildi.html",
+    "href": "fikirler/2026-11-28-site-acildi.html",
+    "title": "Site açıldı",
+    "section": "",
+    "text": "Bu site; projelerimi, fikirlerimi ve ders notlarımı tek bir yerde toplamak için kuruldu. Quarto ile yazılıyor ve GitHub Pages üzerinde yayınlanıyor. Zamanla büyüyecek.",
+    "crumbs": [
+      "İçindekiler",
+      "Fikirler",
+      "Site açıldı"
+    ]
+  },
+  {
+    "objectID": "egitim/index.html",
+    "href": "egitim/index.html",
+    "title": "Eğitim",
+    "section": "",
+    "text": "Ders notları konulara göre ayrılmıştır. Her not aynı düzeni izler: öğrenme hedefleri, temel kavramlar, adım adım formüller, çözümlü örnek, devre şeması, deney ve alıştırmalar.\n\nDevre Analizi\nElektronik\nKontrol",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim"
+    ]
+  },
+  {
+    "objectID": "egitim/devre-analizi/index.html",
+    "href": "egitim/devre-analizi/index.html",
+    "title": "Devre Analizi",
+    "section": "",
+    "text": "Ohm ve Kirchhoff yasalarından başlayarak DC ve AC devre analizi. Notlar önerilen okuma sırasına göre listelenmiştir.\n\n\n\n\n\n\n   \n    \n    \n      Sıralama Öğesi\n      Varsayılan\n      \n        Konu\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nKonu\n\n\n\nÖzet\n\n\n\nOkuma süresi\n\n\n\n\n\n\n\n\nGerilim Bölücü\n\n\nİki dirençle bir gerilimin istenen orana nasıl bölündüğü.\n\n\n2 dakika\n\n\n\n\n\n\nEşleşen öğe yok",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim",
+      "Devre Analizi"
+    ]
+  },
+  {
+    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#öğrenme-hedefleri",
+    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#öğrenme-hedefleri",
+    "title": "Gerilim Bölücü",
+    "section": "Öğrenme Hedefleri",
+    "text": "Öğrenme Hedefleri\nBu notun sonunda öğrenci:\n\nGerilim bölücü (voltage divider) devresini tanımlayabilecek,\nÇıkış gerilimini Ohm yasası ve Kirchhoff’un gerilim yasasından türetebilecek,\nHesaplanan değeri ölçümle karşılaştırabilecek.",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim",
+      "Devre Analizi",
+      "Gerilim Bölücü"
+    ]
+  },
+  {
+    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#temel-kavramlar",
+    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#temel-kavramlar",
+    "title": "Gerilim Bölücü",
+    "section": "Temel Kavramlar",
+    "text": "Temel Kavramlar\nSeri bağlı iki dirençten aynı akım geçer. Kaynak gerilimi, dirençler arasında direnç değerleriyle orantılı olarak paylaşılır. Çıkış, alttaki direncin uçlarından alınır.",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim",
+      "Devre Analizi",
+      "Gerilim Bölücü"
+    ]
+  },
+  {
+    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#formüller",
+    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#formüller",
+    "title": "Gerilim Bölücü",
+    "section": "Formüller",
+    "text": "Formüller\nSeri devrede eşdeğer direnç:\n\\[\nR_{\\text{eş}} = R_1 + R_2\n\\]\nDevreden geçen akım, Ohm yasasından:\n\\[\nI = \\frac{V_{in}}{R_{\\text{eş}}} = \\frac{V_{in}}{R_1 + R_2}\n\\]\nÇıkış gerilimi \\(R_2\\) üzerindeki gerilimdir:\n\\[\n\\begin{aligned}\nV_{out} &= I \\cdot R_2 \\\\\n        &= \\frac{V_{in}}{R_1 + R_2} \\cdot R_2 \\\\\n        &= V_{in} \\cdot \\frac{R_2}{R_1 + R_2}\n\\end{aligned}\n\\tag{1}\\]",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim",
+      "Devre Analizi",
+      "Gerilim Bölücü"
+    ]
+  },
+  {
+    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#çözümlü-örnek",
+    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#çözümlü-örnek",
+    "title": "Gerilim Bölücü",
+    "section": "Çözümlü Örnek",
+    "text": "Çözümlü Örnek\nSoru: \\(V_{in} = 12\\ \\text{V}\\), \\(R_1 = 10\\ \\text{k}\\Omega\\) ve \\(R_2 = 5\\ \\text{k}\\Omega\\) ise \\(V_{out}\\) kaç volttur?\nÇözüm: Eşitlik 1’da sembolleri sırayla yerine koyalım:\n\\[\n\\begin{aligned}\nV_{out} &= V_{in} \\cdot \\frac{R_2}{R_1 + R_2} \\\\\n        &= 12\\ \\text{V} \\cdot \\frac{5\\ \\text{k}\\Omega}{10\\ \\text{k}\\Omega + 5\\ \\text{k}\\Omega} \\\\\n        &= 12\\ \\text{V} \\cdot \\frac{5\\ \\text{k}\\Omega}{15\\ \\text{k}\\Omega} \\\\\n        &= 12\\ \\text{V} \\cdot \\frac{1}{3} \\\\\n        &= 4\\ \\text{V}\n\\end{aligned}\n\\]",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim",
+      "Devre Analizi",
+      "Gerilim Bölücü"
+    ]
+  },
+  {
+    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#devre-şeması",
+    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#devre-şeması",
+    "title": "Gerilim Bölücü",
+    "section": "Devre Şeması",
+    "text": "Devre Şeması\n\n\n\n\n\n\nŞekil 1: Gerilim bölücü devresi",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim",
+      "Devre Analizi",
+      "Gerilim Bölücü"
+    ]
+  },
+  {
+    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#deneyuygulama",
+    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#deneyuygulama",
+    "title": "Gerilim Bölücü",
+    "section": "Deney/Uygulama",
+    "text": "Deney/Uygulama\nMalzemeler: 12 V DC kaynak, 10 kΩ ve 5,1 kΩ direnç, breadboard, multimetre.\nAdımlar:\n\nDevreyi Şekil 1’deki gibi kur.\nMultimetreyi DC gerilim kademesine al ve \\(R_2\\) uçlarındaki gerilimi ölç.\nÖlçtüğün değeri hesapladığın değerle karşılaştır.\n\n\n\n\nÖlçüm\nHesaplanan\nÖlçülen\nHata (%)\n\n\n\n\n\\(V_{out}\\)\n4,00 V\n\n\n\n\n\n\nÇıkışa bir yük bağlarsan \\(V_{out}\\) neden düşer? Yükün direnci küçüldükçe ne olur?",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim",
+      "Devre Analizi",
+      "Gerilim Bölücü"
+    ]
+  },
+  {
+    "objectID": "egitim/devre-analizi/01-gerilim-bolucu.html#alıştırmalar",
+    "href": "egitim/devre-analizi/01-gerilim-bolucu.html#alıştırmalar",
+    "title": "Gerilim Bölücü",
+    "section": "Alıştırmalar",
+    "text": "Alıştırmalar\n\n\\(V_{in} = 5\\ \\text{V}\\) ve \\(R_1 = R_2\\) ise \\(V_{out}\\) kaçtır?\n\\(V_{in} = 9\\ \\text{V}\\) kaynaktan \\(3{,}3\\ \\text{V}\\) elde etmek için \\(R_1 = 10\\ \\text{k}\\Omega\\) ise \\(R_2\\) ne olmalıdır?\nÇıkışa \\(R_L = 5\\ \\text{k}\\Omega\\) yük bağlanırsa örnekteki \\(V_{out}\\) nasıl değişir?\n\n\n\n\n\n\n\nİpucuAlıştırma 3 için ipucu\n\n\n\n\n\nYük, \\(R_2\\) ile paralel bağlanır. Önce \\(R_2 \\parallel R_L\\) eşdeğerini bul.",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim",
+      "Devre Analizi",
+      "Gerilim Bölücü"
+    ]
+  },
+  {
+    "objectID": "egitim/elektronik/index.html",
+    "href": "egitim/elektronik/index.html",
+    "title": "Elektronik",
+    "section": "",
+    "text": "Diyot, transistör, işlemsel yükselteç ve temel elektronik devreler. Notlar önerilen okuma sırasına göre listelenmiştir.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\nKonu\nÖzet\nOkuma süresi\n\n\n\n\n\nEşleşen öğe yok",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim",
+      "Elektronik"
+    ]
+  },
+  {
+    "objectID": "egitim/kontrol/index.html",
+    "href": "egitim/kontrol/index.html",
+    "title": "Kontrol",
+    "section": "",
+    "text": "Transfer fonksiyonu, kararlılık ve MATLAB/Simulink ile kontrol sistemleri. Notlar önerilen okuma sırasına göre listelenmiştir.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\nKonu\nÖzet\nOkuma süresi\n\n\n\n\n\nEşleşen öğe yok",
+    "crumbs": [
+      "İçindekiler",
+      "Eğitim",
+      "Kontrol"
+    ]
+  },
+  {
+    "objectID": "fikirler/index.html",
+    "href": "fikirler/index.html",
+    "title": "Fikirler",
+    "section": "",
+    "text": "Burada yarım kalmış, üzerinde düşündüğüm ya da ileride projeye dönüşebilecek fikirleri paylaşıyorum.\n\n\n\n\n\n\n\n\n\nSite açıldı\n\n\n\nduyuru\n\n\n\n\nBu sitenin neden ve nasıl kurulduğuna dair kısa bir not.\n\n\n\n\n\n\n28 Kasım 2026\n\n\n\n\n\nEşleşen öğe yok",
+    "crumbs": [
+      "İçindekiler",
+      "Fikirler"
+    ]
+  },
+  {
+    "objectID": "icindekiler.html",
+    "href": "icindekiler.html",
+    "title": "İçindekiler",
+    "section": "",
+    "text": "İçindekiler yükleniyor…",
+    "crumbs": [
+      "İçindekiler"
+    ]
   },
   {
     "objectID": "projeler/aviyonik/index.html",
     "href": "projeler/aviyonik/index.html",
     "title": "Aviyonik Projeleri",
     "section": "",
-    "text": "Roket aviyoniği, uçuş bilgisayarı, telemetri ve güç sistemleri.\n\n\n\n\n\n\n\n\nEşleşen öğe yok\n Başa dön"
+    "text": "Roket aviyoniği, uçuş bilgisayarı, telemetri ve güç sistemleri.\n\n\n\n\n\n\n\n\nEşleşen öğe yok",
+    "crumbs": [
+      "İçindekiler",
+      "Projeler",
+      "Aviyonik"
+    ]
   },
   {
     "objectID": "projeler/index.html",
     "href": "projeler/index.html",
     "title": "Projeler",
     "section": "",
-    "text": "Her proje kendi klasöründe, kendi dosyalarıyla birlikte durur. Alana göre görmek için: Aviyonik · Elektronik · Yapay Zekâ\n\n\n\n\n\n\n\n\nEşleşen öğe yok\n Başa dön"
+    "text": "Her proje kendi klasöründe, kendi dosyalarıyla birlikte durur. Alana göre görmek için: Aviyonik · Elektronik · Yapay Zekâ\n\n\n\n\n\n\n\n\nEşleşen öğe yok",
+    "crumbs": [
+      "İçindekiler",
+      "Projeler"
+    ]
   }
 ]
